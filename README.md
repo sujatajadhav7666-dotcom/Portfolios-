@@ -15,6 +15,4 @@ I am a student learning web development.
 ## Technologies Used
 - HTML
 - CSS
-- JavaScript
-- 
-  https://sujatajadhav7666-dotcom.github.io/Portfolios-/
+- JavaScript  https://sujatajadhav7666-dotcom.github.io/Portfolios-/
